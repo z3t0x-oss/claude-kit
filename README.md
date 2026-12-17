@@ -15,6 +15,11 @@ git clone https://github.com/z3t0x-oss/claude-kit ~/claude-kit && bash ~/claude-
 ```
 Update later: `cd ~/claude-kit && git pull && bash install.sh`
 
+## Video skills (fetched at install time)
+
+- remotion-dev/skills (14 Remotion skills). Remotion itself is free for individuals and companies of up to 3 people; larger teams need a company license (remotion.dev/license).
+- Vincentwei1021/video-shotcraft (Apache 2.0): cinematic product videos with Remotion.
+
 ## Token savers (set up by install.sh)
 
 - RTK (rtk-ai/rtk, Apache 2.0): installs the checksum-verified release binary to ~/.local/bin and runs `rtk init -g --agent claude --auto-patch`. Skipped if the download fails.
