@@ -19,6 +19,8 @@ Update later: `cd ~/claude-kit && git pull && bash install.sh`
 
 Skills: ui-ux-pro-max, impeccable, design-taste-frontend (taste-skill), web-design-guidelines, vercel-react-best-practices, vercel-composition-patterns, design-md-references.
 
+Marketing (coreyhaines31/marketingskills, MIT): copywriting, cro, ad-creative, ads, social, product-marketing, offers, pricing, marketing-psychology, launch, emails, video, customer-research, marketing-ideas.
+
 Agents (16): node-specialist, webhook-engineer, frontend-developer, postgres-pro, prompt-engineer, python-pro, code-reviewer, security-auditor, debugger, gdpr-ccpa-compliance, deployment-engineer, quant-analyst, risk-manager, landing-page-copywriter, seo-specialist, content-marketer.
 
-Sources (each keeps its own license file): nextlevelbuilder/ui-ux-pro-max-skill (MIT), pbakaus/impeccable (Apache 2.0), Leonxlnx/taste-skill (MIT), vercel-labs/agent-skills (MIT), rohitg00/awesome-claude-design (MIT), VoltAgent/awesome-claude-code-subagents (MIT), wshobson/agents (MIT).
+Sources (each keeps its own license file): nextlevelbuilder/ui-ux-pro-max-skill (MIT), pbakaus/impeccable (Apache 2.0), Leonxlnx/taste-skill (MIT), vercel-labs/agent-skills (MIT), rohitg00/awesome-claude-design (MIT), coreyhaines31/marketingskills (MIT), VoltAgent/awesome-claude-code-subagents (MIT), wshobson/agents (MIT).
