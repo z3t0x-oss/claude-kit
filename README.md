@@ -15,6 +15,11 @@ git clone https://github.com/z3t0x-oss/claude-kit ~/claude-kit && bash ~/claude-
 ```
 Update later: `cd ~/claude-kit && git pull && bash install.sh`
 
+## Token savers (set up by install.sh)
+
+- RTK (rtk-ai/rtk, Apache 2.0): installs the checksum-verified release binary to ~/.local/bin and runs `rtk init -g --agent claude --auto-patch`. Skipped if the download fails.
+- Caveman (JuliusBrussee/caveman, Apache 2.0): skills `caveman` and `caveman-compress`; a line in ~/.claude/CLAUDE.md turns caveman mode on at session start. Say "normal mode" to turn it off; delete the `claude-kit:caveman` block to disable it for good.
+
 ## Contents
 
 Skills: ui-ux-pro-max, impeccable, design-taste-frontend (taste-skill), web-design-guidelines, vercel-react-best-practices, vercel-composition-patterns, design-md-references.
