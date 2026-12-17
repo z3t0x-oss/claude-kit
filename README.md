@@ -1,0 +1,24 @@
+# claude-kit
+
+Skills and subagents for Claude Code, installed into `~/.claude`.
+
+## Cloud sessions (claude.ai/code): environment Setup script
+
+```bash
+git clone --depth 1 https://github.com/z3t0x-oss/claude-kit /tmp/claude-kit && bash /tmp/claude-kit/install.sh
+```
+
+## Local computer
+
+```bash
+git clone https://github.com/z3t0x-oss/claude-kit ~/claude-kit && bash ~/claude-kit/install.sh
+```
+Update later: `cd ~/claude-kit && git pull && bash install.sh`
+
+## Contents
+
+Skills: ui-ux-pro-max, impeccable, design-taste-frontend (taste-skill), web-design-guidelines, vercel-react-best-practices, vercel-composition-patterns, design-md-references.
+
+Agents (16): node-specialist, webhook-engineer, frontend-developer, postgres-pro, prompt-engineer, python-pro, code-reviewer, security-auditor, debugger, gdpr-ccpa-compliance, deployment-engineer, quant-analyst, risk-manager, landing-page-copywriter, seo-specialist, content-marketer.
+
+Sources (each keeps its own license file): nextlevelbuilder/ui-ux-pro-max-skill (MIT), pbakaus/impeccable (Apache 2.0), Leonxlnx/taste-skill (MIT), vercel-labs/agent-skills (MIT), rohitg00/awesome-claude-design (MIT), VoltAgent/awesome-claude-code-subagents (MIT), wshobson/agents (MIT).
