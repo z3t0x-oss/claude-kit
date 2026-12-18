@@ -21,10 +21,10 @@ rm -rf "$TMPV"
 # RTK: filters command output before it reaches Claude. Checksum-verified release binary.
 export PATH="$HOME/.local/bin:$PATH"
 if ! command -v rtk >/dev/null 2>&1; then
-  sh "$KIT/tools/rtk-install.sh" >/dev/null 2>&1 || echo "claude-kit: RTK install skipped (download failed)"
+  sh "$KIT/tools/rtk-install.sh" </dev/null >/dev/null 2>&1 || echo "claude-kit: RTK install skipped (download failed)"
 fi
 if command -v rtk >/dev/null 2>&1; then
-  rtk init -g --agent claude --auto-patch >/dev/null 2>&1 && echo "claude-kit: RTK hook on" || echo "claude-kit: RTK hook setup failed"
+  rtk init -g --agent claude --auto-patch </dev/null >/dev/null 2>&1 && echo "claude-kit: RTK hook on" || echo "claude-kit: RTK hook setup failed"
 fi
 
 # Caveman (short replies) on by default, once.
